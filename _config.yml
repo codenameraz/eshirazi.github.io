@@ -1,0 +1,10 @@
+title: "Ehsan Shirazi — AI + Creative Technology"
+description: "Escalation Engineering • Kubernetes & Service Mesh • AI-Driven Data/Storage"
+theme: minima
+timezone: America/New_York
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
